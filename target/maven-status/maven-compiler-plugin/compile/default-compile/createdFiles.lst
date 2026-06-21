@@ -1,0 +1,5 @@
+com\mycompany\sistema_inventario\dao\usuarioDAO.class
+com\mycompany\sistema_inventario\Sistema_inventario.class
+com\mycompany\sistema_inventario\conexion\conexionBD.class
+com\mycompany\sistema_inventario\principal\main.class
+com\mycompany\sistema_inventario\modelo\usuario.class
